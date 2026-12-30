@@ -92,7 +92,7 @@ Comprehensive database querying resources, schema definitions, and verified solu
 - **[Datasets](./SQL/Datasets/)**: Complete DDL and mock data insertion scripts (e.g., [`MySQL_Practice_Dataset.sql`](./SQL/Datasets/MySQL_Practice_Dataset.sql) with 11 tables covering employee hierarchies, e-commerce transactions, and user logins).
 - **[Interview Questions](./SQL/Interview-Questions/)**: Curated technical interview question banks (e.g., [`SQL_Interview_Question_Bank_200.pdf`](./SQL/Interview-Questions/SQL_Interview_Question_Bank_200.pdf)).
 - **[Practice Problems](./SQL/Practice-Problems/)**: Categorized query problem sets across difficulty levels.
-- **[Solutions](./SQL/Solutions/)**: Tested solutions with step-by-step query logic and verified outputs ([Part 1: Levels 1–4](./SQL/Solutions/SQL_Solutions_L1_L4_Part1_With_Output.pdf), [Part 2: Levels 5–8](./SQL/Solutions/SQL_Solutions_L5_L8_Part2_With_Output.pdf)).
+- **[Solutions](./SQL/Solutions/)**: Tested solutions with step-by-step query logic and verified outputs ([Part 1: Levels 1 to 4](./SQL/Solutions/SQL_Solutions_L1_L4_Part1_With_Output.pdf), [Part 2: Levels 5 to 8](./SQL/Solutions/SQL_Solutions_L5_L8_Part2_With_Output.pdf)).
 - **[Concepts](./SQL/Concepts/)**: Theoretical deep dives into indexing, ACID transactions, window functions, and execution plans.
 
 📖 **Read more**: [SQL Module Guide](./SQL/README.md)
